@@ -762,3 +762,8 @@ html:not(.js) .light .manifesto__text .w { color: var(--navy); }
   .brand__logo { height: 50px; }
   .footer .brand__logo { height: 70px; }
 }
+
+/* home hero photo (white truck on highway): keep the truck clear of the headline */
+.hero__media img { object-position: 8% 50%; transform-origin: 30% 50%; }
+@media (max-width: 960px) { .hero__media img { object-position: 64% 50%; } }
+@media (max-width: 640px) { .hero__media img { object-position: 70% 50%; } }

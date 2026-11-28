@@ -33,6 +33,8 @@ window.SAPSAN_FR = {
     "Rooted in Atlantic Canada.<br><em>Driven by Excellence.</em>": "Enracinés au Canada atlantique.<br><em>Portés par l’excellence.</em>"
   },
   text: {
+    "A white semi-truck on an open highway under a blue sky": "Un semi-remorque blanc sur une autoroute dégagée sous un ciel bleu",
+    "A row of white semi-trucks parked outside a terminal": "Une rangée de semi-remorques blancs stationnés devant un terminal",
     /* round 3 */
     "Refrigerated": "Réfrigéré",
     "Freight Management": "Gestion du fret",
@@ -124,11 +126,6 @@ window.SAPSAN_FR = {
     "We work with you to create a schedule that fits your lifestyle.": "Nous établissons avec vous un horaire adapté à votre mode de vie.",
     "Reliable Equipment": "De l’équipement fiable",
     "Well-maintained trucks and trailers to keep you safe and on the road.": "Des camions et des remorques bien entretenus pour rouler en toute sécurité.",
-    "Dedicated Support": "Un soutien dévoué",
-    "A responsive dispatch team that is always ready to help.": "Une équipe de répartition réactive, toujours prête à aider.",
-    "Respect & Fairness": "Respect et équité",
-    "A professional culture built on trust, communication, and mutual respect.": "Une culture professionnelle fondée sur la confiance, la communication et le respect mutuel.",
-    "Long-term opportunities with a company that invests in its people.": "Des perspectives à long terme avec une entreprise qui investit dans ses gens.",
     /* page titles */
     "Sapsan Logistics Inc — Trucking & Freight from Moncton, NB": "Sapsan Logistics Inc — Camionnage et fret depuis Moncton (N.-B.)",
     "About — Sapsan Logistics Inc | Moncton, New Brunswick": "À propos — Sapsan Logistics Inc | Moncton, Nouveau-Brunswick",
@@ -167,7 +164,6 @@ window.SAPSAN_FR = {
 
     /* home */
     "Introduction": "Introduction",
-    "A semi-truck driving through a winter storm on a mountain highway": "Un semi-remorque roulant dans une tempête hivernale sur une route de montagne",
     "Canada ⇄ USA": "Canada ⇄ É.-U.",
     "Reliable freight solutions across Canada and the USA. Driven by commitment. Delivered with confidence.": "Des solutions de transport fiables partout au Canada et aux États-Unis. Portées par l’engagement. Livrées avec confiance.",
     "Request a quote": "Demander une soumission",
@@ -262,7 +258,6 @@ window.SAPSAN_FR = {
     "Pickup and delivery addresses, dates and appointment times, commodity, weight, dimensions or pallet count, any special handling (temperature, liftgate), and contact names at both ends.": "Les adresses d’enlèvement et de livraison, les dates et heures de rendez-vous, la marchandise, le poids, les dimensions ou le nombre de palettes, toute manutention particulière (température, hayon) et le nom des personnes-ressources aux deux extrémités.",
 
     /* careers */
-    "View from a truck cab of a blue semi on a mountain highway": "Vue depuis une cabine d’un semi-remorque bleu sur une route de montagne",
     "Professional drivers · Owner-operators · Dispatch": "Chauffeurs professionnels · Propriétaires-exploitants · Répartition",
     "Open positions": "Postes ouverts",
     "Find your seat.": "Trouvez votre place.",
